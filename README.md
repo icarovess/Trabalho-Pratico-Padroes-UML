@@ -92,7 +92,7 @@ O sistema utiliza a fábrica correspondente para criar o mecanismo de envio e ap
 
 ## Autor
 
-Desenvolvido como atividade acadêmica para a disciplina de Engenharia de Software, com foco em modelagem UML e aplicação de padrões de projeto.
+Desenvolvido como atividade acadêmica para a disciplina de Análise e Projeto de Sistemas I, com foco em modelagem UML e aplicação de padrões de projeto.
 
 **Projeto:** Trabalho Prático – AP2  
 **Linguagem:** Python
